@@ -216,7 +216,7 @@ impl From<i16> for ScoreGameMode {
 }
 
 /// Time window used by the bucketed score queries and the changelog history.
-#[derive(Deserialize, Default, Debug, Clone, PartialEq, Eq)]
+#[derive(Deserialize, Serialize, Default, Debug, Clone, Copy, PartialEq, Eq)]
 #[cfg_attr(feature = "openapi", derive(utoipa::ToSchema))]
 pub enum BucketSize {
     #[default]
