@@ -25,7 +25,7 @@ use sqlx::{
 /// Postgres `TIMESTAMPTZ` mapped to a UTC timestamp.
 pub type Timestamp = DateTime<Utc>;
 
-#[derive(Debug)]
+#[derive(Debug, Clone)]
 pub struct Database {
     pool: PgPool,
 }

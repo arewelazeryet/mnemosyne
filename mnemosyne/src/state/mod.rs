@@ -9,6 +9,7 @@ use crate::database::{
 use futures::TryFutureExt;
 use mnemosyne_macros::valkey_cache;
 
+#[derive(Clone)]
 pub struct State {
     cache: redis::aio::ConnectionManager,
     database: Database,
